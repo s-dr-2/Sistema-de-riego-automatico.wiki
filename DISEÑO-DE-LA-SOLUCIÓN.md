@@ -14,3 +14,13 @@ El diagrama de flujo general demuestra el funcionamiento del dispositivo, muestr
 ![diagrama tecnologico](https://github.com/user-attachments/assets/ea02228f-417c-489d-9d5d-2c61a8519e0d)
 
 ## -Impacto ambiental y acciones propuestas de mitigación:
+
+### **Impactos ambientales:**
+
+-El impacto ambiental más notable  es el consumo continuo de energía, debido a que el dispositivo no usa baterías, sino que se conecta directo al toma-corriente, que aunque la ESP32 no tenga un gran consumo de energía, sigue habiendo un consumo constante.
+
+-otro posible impacto ambiental seria el un caso posible en el que se ingresen datos incorrectos (como la hora de riego, o la hora estándar), el cual por consecuencia evitaría que el dispositivo cumpla su función, o por lo menos no sea tan eficiente al realizar su función.
+
+### **Acciones propuestas de mitigación:**
+
+-Se propuso cambiar el diseño para 
