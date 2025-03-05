@@ -11,7 +11,7 @@
 ## -Descripción del proyecto:
  -Nuestro proyecto buscar adentrarse en la problemática más importante del mundo actualmente, el ahorro del agua, en especifico en el área del riego a plantas caseras, siendo que muchas personas a nivel global no conocen con exactitud cuanta agua debería de regarse en una planta ya que esto depende de factores como el tamaño de la maceta en donde se encuentra la planta, la temperatura de la planta y del ambiente, la humedad de su tierra, etc...
 
-Con este proyecto se busca poner nuestro granito de arena, automatizando la cantidad de agua que se dispensara a una planta teniendo en cuenta los siguientes factores:
+Con este proyecto se busca empezar sistemas de ahorro de agua de todo tipo, sean plantas domesticas, cultivos de alimentos, distribución de agua a nivel nacional, etc... siendo este el principio de dicho objetivo, automatizando la cantidad de agua que se dispensara a una planta domestica teniendo en cuenta los siguientes factores:
 
 -Temperatura del ambiente y de la tierra de la planta.
 
