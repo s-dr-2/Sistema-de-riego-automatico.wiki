@@ -5,3 +5,17 @@
  Diseño de circuito de bomba de agua
 
 ## Diseño de PCB en KiCad:
+
+### Diseño esquemático del circuito:
+
+### Diseño de PCB layout:
+
+### Imagen PNG en 3D del diseño final de la PCB:
+
+### PCB fabricada:
+
+### PCB con componentes soldados:
+
+### PCB con los sensores, actuadores y demás componentes interconectados:
+
+
