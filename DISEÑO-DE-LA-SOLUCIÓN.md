@@ -6,9 +6,11 @@ El diagrama de caja negra busca mostrar o dar una idea de como deben funcionar l
 
 ## -Diagrama tecnológico:
 
-![diagrama tecnologico](https://github.com/user-attachments/assets/ea02228f-417c-489d-9d5d-2c61a8519e0d)
-
 
 ## -Diagrama de flujo general:
+
+El diagrama de flujo general demuestra el funcionamiento del dispositivo, muestra como ocurre la interacción del usuario con el dispositivo al ingresar los datos, los componentes que procesan esos datos y el resultado final.
+
+![diagrama tecnologico](https://github.com/user-attachments/assets/ea02228f-417c-489d-9d5d-2c61a8519e0d)
 
 ## -Impacto ambiental y acciones propuestas de mitigación:
