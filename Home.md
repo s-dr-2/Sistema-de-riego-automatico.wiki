@@ -25,4 +25,22 @@ Donde también se abordaran temas de electrónica (circuitos y sensores) y progr
 
 ## -Palabras clave:
 
+< **Agua** >: Líquido transparente, incoloro, inodoro e insípido en estado puro, cuyas moléculas están formadas por dos átomos de hidrógeno y uno de oxígeno, y que constituye el componente más abundante de la superficie terrestre y el mayoritario de todos los organismos vivos. (Fórmula HO). 
 
+< **Sensor** >: Dispositivo que detecta una determinada acción externa, temperatura, presión, etcétera, y la transmite adecuadamente.
+
+ < **Planta** >: Ser vivo autótrofo y fotosintético, cuyas células poseen pared compuesta principalmente de celulosa y carecen de capacidad locomotora. 
+
+< **Automatizar** >: consiste en usar la tecnología para realizar tareas con muy poca intervención humana. Se puede implementar en cualquier sector en el que se lleven a cabo tareas repetitivas. 
+
+< **Administrar** >: Graduar o dosificar el uso de algo, para obtener mayor rendimiento de ello o para que produzca mejor efecto.
+
+ < **Circuito** >: conjunto de elementos eléctricos conectados entre sí que permiten generar, transportar y utilizar la energía eléctrica con la finalidad de transformarla en otro tipo de energía
+
+< **Ahorro** >: es el porcentaje de los agua que la persona no gasta, con el propósito de reducir la cantidad de agua usada para evitar desperdiciarla ya que podría agotar poco a poco este recurso y/o hacerle daño a la planta.
+
+< **Micro-Python** >: es una implementación de software de un lenguaje de programación en gran medida compatible con Python 3, escrito en C, que está optimizado para ejecutarse en un microcontrolador.
+
+< **Huella** >: definen las conexiones de cobre entre los componentes físicos y las pistas enrutadas en una placa de circuito.
+
+< **PCB** >: sus siglas en inglés corresponden a placa de circuito impreso ("printed circuit board" en inglés), y se define como un circuito cuyos componentes y conductores están contenidos dentro de una estructura mecánica.
