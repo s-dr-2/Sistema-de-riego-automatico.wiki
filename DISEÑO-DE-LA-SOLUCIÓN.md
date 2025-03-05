@@ -2,11 +2,13 @@
 
 El diagrama de caja negra busca mostrar o dar una idea de como deben funcionar los componentes del dispositivo a través de estos, de variables que asigna el usuario, etc...  dando a entender el paso a paso del proceso. 
 
+![Diagrama de caja negra](https://github.com/user-attachments/assets/2dde6025-85a0-47ac-b0eb-49b266825188)
 
-## -Diagramas tecnológicos:
+## -Diagrama tecnológico:
+
+![diagrama tecnologico](https://github.com/user-attachments/assets/ea02228f-417c-489d-9d5d-2c61a8519e0d)
+
 
 ## -Diagrama de flujo general:
 
 ## -Impacto ambiental y acciones propuestas de mitigación:
-
-![Diagrama de caja negra](https://github.com/s-dr-2/Sistema-de-riego-automatico/blob/63679b114bd75b824ce68e088b8635c30cd28841/Diagrama%20sin%20t%C3%ADtulo.drawio)
