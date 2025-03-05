@@ -2,7 +2,7 @@
 
 El diagrama de caja negra busca mostrar o dar una idea de como deben funcionar los componentes del dispositivo a través de estos, de variables que asigna el usuario, etc...  dando a entender el paso a paso del proceso. 
 
-![Diagrama de caja negra](https://github.com/user-attachments/assets/2dde6025-85a0-47ac-b0eb-49b266825188)
+![Diagrama de caja negra](https://github.com/user-attachments/assets/2dde6025-85a0-47ac-b0eb-49b266825188) 
 
 ## -Diagrama tecnológico:
 
@@ -23,4 +23,6 @@ El diagrama de flujo general demuestra el funcionamiento del dispositivo, muestr
 
 ### **Acciones propuestas de mitigación:**
 
--Se propuso cambiar el diseño para 
+-Se propuso cambiar el diseño para pasar de necesitar conectarse a algún toma-corriente a solo requerir  baterías, volviéndolo más portable y con un consumo fijo y limitado, en vez de un consumo fijo y constante.
+
+-Se propuso cambiar la programación, tal que no solo le muestre el estado de la planta al usuario sino que respecto a esos datos, calcular la cantidad de agua necesaria para la planta. 
