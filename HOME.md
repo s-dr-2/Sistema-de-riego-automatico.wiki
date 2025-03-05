@@ -1,4 +1,4 @@
-# SISTEMA DE RIEGO AUTOMATICO
+## SISTEMA DE RIEGO AUTOMATICO
 
 ## -Integrantes:
  -Santiago Dueñas Rincon - sduenasr@unal.edu.co
