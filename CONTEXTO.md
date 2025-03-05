@@ -13,4 +13,7 @@ Como prueba de ello, esta en la actualidad de la capital del país, con el racio
 
 -El proyecto busca ser eficiente en el ámbito domestico, con plantas pequeñas sean de tipo ornamentales u hortalizas pequeñas.
 
-## -CRONOGRAMA
+-El proyecto buscar además de ser eficiente, ser bastante fácil de usar para el usuario, aunque no tenga conocimientos de electrónica.
+
+## -CRONOGRAMA:
+
