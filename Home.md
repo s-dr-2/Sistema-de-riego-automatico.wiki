@@ -44,3 +44,9 @@ Donde también se abordaran temas de electrónica (circuitos y sensores) y progr
 < **Huella** >: definen las conexiones de cobre entre los componentes físicos y las pistas enrutadas en una placa de circuito.
 
 < **PCB** >: sus siglas en inglés corresponden a placa de circuito impreso ("printed circuit board" en inglés), y se define como un circuito cuyos componentes y conductores están contenidos dentro de una estructura mecánica.
+
+## -Poster:
+
+## -Banner de resultado final:
+
+## -Video:
