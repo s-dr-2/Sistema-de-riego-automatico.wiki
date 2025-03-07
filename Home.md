@@ -54,3 +54,5 @@ Donde también se abordaran temas de electrónica (circuitos y sensores) y progr
 ![SISTEMA DE RIEGO AUTOMATIVO banner](https://github.com/user-attachments/assets/3ef197dd-6922-4955-88ff-5dd8c3dd34cf)
 
 ## -Video:
+
+[Video De explicación del proyecto](https://youtu.be/aktE0Cgkla4)
