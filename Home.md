@@ -47,6 +47,10 @@ Donde también se abordaran temas de electrónica (circuitos y sensores) y progr
 
 ## -Poster:
 
+![Plantilla Encuentro Ingenia Futuro 2024-2S pdf](https://github.com/user-attachments/assets/357d914c-b73e-4f9d-ac02-32d696798e74)
+
 ## -Banner de resultado final:
+
+![SISTEMA DE RIEGO AUTOMATIVO banner](https://github.com/user-attachments/assets/3ef197dd-6922-4955-88ff-5dd8c3dd34cf)
 
 ## -Video:
