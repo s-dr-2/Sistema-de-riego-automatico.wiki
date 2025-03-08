@@ -17,8 +17,6 @@ Con este proyecto se busca empezar sistemas de ahorro de agua de todo tipo, sean
 
 -Humedad de la tierra de la planta.
 
--Calidad del agua (pH).
-
 -Cantidad de agua actual de la maceta.
 
 Donde también se abordaran temas de electrónica (circuitos y sensores) y programación (micro Python) para lograr el propósito del proyecto, descubriremos las dificultades de realizar este proyecto y la solución que se implemento para cada problema presentado durante el proceso de desarrollo.
